@@ -1,0 +1,1 @@
+Welcome to the MythicDrops wiki! I'll be populating this with more information as time goes along.
