@@ -5,12 +5,16 @@ Make sure to shut down the server first, make your changes, and then restart the
 ### Is there a reload command? That'd solve the problem from the first question!
 I've tried writing an effective reload command for a few months now; none of my methods seem to work. Until I can figure out the best way to do so, I will not add a reload command.
 
+## Mob Drops
+### I added new tiers. Why don't mobs drop them?
+In order for mobs to drop the new tiers, you need to go into the creatureSpawning.yml and add them to the mobs you want to drop. If you look for the "tierDrops" section of the creatureSpawning.yml, you'll see the lists of tiers for different mobs. Add the new tier names to that list and you'll be good to go.
+
+### Why aren't mobs from [insert plugin name here] spawning with items?
+They might be overriding the way that mobs spawn with items. If you make a ticket here on GitHub, I'll try and sort it out for you.
+
 ## Item Generation
 ### How does item generation work?
 Item generation in MythicDrops is rather complex. We first check if the item can be an unidentified item, an identity tome, or a socket gem. If it can be one of those, we make the item one of those and give it to the mob. If not, we continue on with the item generation. We then choose a tier out of the list that the mob is allowed to use (configurable in the creatureSpawning.yml). After that, we choose a random material out of the allowed materials for that tier and give it a name, lore, and enchantments based on your configuration. We then give the item to the mob and let it loose.
-
-### I added new tiers. Why don't mobs drop them?
-In order for mobs to drop the new tiers, you need to go into the creatureSpawning.yml and add them to the mobs you want to drop. If you look for the "tierDrops" section of the creatureSpawning.yml, you'll see the lists of tiers for different mobs. Add the new tier names to that list and you'll be good to go.
 
 ## Socketting
 ### How do I use a Socket Gem?
@@ -23,3 +27,7 @@ You must first acquire an Identity Tome and an Unidentified Item. Once you do so
 ## Equipment
 ### I don't want my players to see that mobs have items equipped. How can I turn that off?
 If you go into the config.yml, there's an option there under the "options" heading. It is named "display-mob-equipment" and it controls whether or not mobs appear to have items equipped.
+
+## Bug Reports
+### I don't want to create ANOTHER account to report bugs. Why do you use GitHub for issues instead of BukkitDev?
+Well, BukkitDev's issue tracker is nice, but I can't easily access it from anywhere but http://dev.bukkit.org/. Meanwhile, I can access GitHub's issue tracker from my phone, from the internet, from my desktop, etc. Since I also host all of my code on GitHub, it enables me to refer to the tickets inside my code and not have to worry about manually linking all over the place.
