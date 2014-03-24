@@ -1,3 +1,9 @@
+## Configuration
+### I keep changing the configs, but when I shutdown the server, the changes don't stick! How do I fix that?
+Make sure to shut down the server first, make your changes, and then restart the server.
+### Is there a reload command? That'd solve the problem from the first question!
+I've tried writing an effective reload command for a few months now; none of my methods seem to work. Until I can figure out the best way to do so, I will not add a reload command.
+
 ## Item Generation
 ### How does item generation work?
 Item generation in MythicDrops is rather complex. We first check if the item can be an unidentified item, an identity tome, or a socket gem. If it can be one of those, we make the item one of those and give it to the mob. If not, we continue on with the item generation. We then choose a tier out of the list that the mob is allowed to use (configurable in the creatureSpawning.yml). After that, we choose a random material out of the allowed materials for that tier and give it a name, lore, and enchantments based on your configuration. We then give the item to the mob and let it loose.
@@ -9,3 +15,7 @@ In order to use a Socket Gem, you must look at the type of the Socket Gem. If it
 ## Identifying
 ### How do I use an Identity Tome?
 You must first acquire an Identity Tome and an Unidentified Item. Once you do so, right click with the Identity Tome in your hand and then right click again with the Unidentified Item in your hand. It will then be identified.
+
+## Equipment
+### I don't want my players to see that mobs have items equipped. How can I turn that off?
+If you go into the config.yml, there's an option there under the "options" heading. It is named "display-mob-equipment" and it controls whether or not mobs appear to have items equipped.
