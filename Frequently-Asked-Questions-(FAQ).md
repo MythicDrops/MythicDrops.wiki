@@ -7,6 +7,8 @@ I've tried writing an effective reload command for a few months now; none of my 
 ## Item Generation
 ### How does item generation work?
 Item generation in MythicDrops is rather complex. We first check if the item can be an unidentified item, an identity tome, or a socket gem. If it can be one of those, we make the item one of those and give it to the mob. If not, we continue on with the item generation. We then choose a tier out of the list that the mob is allowed to use (configurable in the creatureSpawning.yml). After that, we choose a random material out of the allowed materials for that tier and give it a name, lore, and enchantments based on your configuration. We then give the item to the mob and let it loose.
+### I added new tiers. Why don't mobs drop them?
+In order for mobs to drop the new tiers, you need to go into the creatureSpawning.yml and add them to the mobs you want to drop. If you look for the "tierDrops" section of the creatureSpawning.yml, you'll see the lists of tiers for different mobs. Add the new tier names to that list and you'll be good to go.
 
 ## Socketting
 ### How do I use a Socket Gem?
