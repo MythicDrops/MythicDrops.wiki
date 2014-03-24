@@ -6,3 +6,5 @@ It takes after Diablo and Torchlight in many regards, especially in its randomiz
 [[MythicDrops Commands|mythicdrops-commands]]
 
 [[MythicDrops Permissions|mythicdrops-permissions]]
+
+[[Frequently Asked Questions (FAQ)|frequently-asked-questions-(faq)]]
