@@ -1,6 +1,6 @@
 * [Home](https://github.com/Nunnery/MythicDrops/wiki)
 * [Frequently Asked Questions (FAQ)](https://github.com/Nunnery/MythicDrops/wiki/Frequently-Asked-Questions-(FAQ))
 * [Configuration](https://github.com/Nunnery/MythicDrops/wiki/Configuration)
-** [config.yml](https://github.com/Nunnery/MythicDrops/wiki/config.yml)
+  * [config.yml](https://github.com/Nunnery/MythicDrops/wiki/config.yml)
 * [Commands](https://github.com/Nunnery/MythicDrops/wiki/MythicDrops-Commands)
 * [Permissions](https://github.com/Nunnery/MythicDrops/wiki/MythicDrops-Permissions)
