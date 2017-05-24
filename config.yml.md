@@ -1,4 +1,4 @@
-```
+```YAML
 version: 4.0.5
 options:
 ## Should the plugin be in debug mode?
