@@ -1,22 +1,23 @@
 ```YAML
-version: 4.0.5
+version: 4.0.7
 options:
 ## Should the plugin be in debug mode?
 ## If you want help with the plugin in the Discord channel,
 ## please turn this setting on.
-  debug: true
+  debug: false
   hooking:
 ## Should the plugin hook into mcMMO and cancel
 ## mcMMO's repair event? This is available
 ## as mcMMO will allow players to rename items
 ## via repairing.
     mcmmo: false
-## Should monsters be given random names? Pulls from the
-## resources/mobnames folder. general.txt applies to all
+## Should monsters who receive drops be given
+## random names? Pulls from the resources/mobnames
+## folder. general.txt applies to all
 ## monsters, while a creeper.txt will only apply to
 ## creepers.
   give-mobs-names: false
-## Should all mobs be given random names? This includes
+## Should all monsters be given random names? This includes
 ## animals like cows and sheep. Pulls from the
 ## resources/mobnames folder. general.txt applies to all
 ## monsters, while a creeper.txt will only apply to
@@ -42,6 +43,15 @@ options:
 ## When removing pre-existing equipment, should bows be
 ## removed from skeletons?
     skeletons-spawn-without-bow: false
+## Allow items to be repaired using an Anvil?
+## This defaults to false as items can be renamed using the Anvil.
+  allow-items-to-be-repaired-by-anvil: false
+## Allow items to be equipped from the item bar using right clicks?
+## This defaults to false as there have been associated item
+## dupe bugs associated with this.
+  allow-equipping-items-via-right-click: false
+## Should leather colors be randomized?
+  randomize-leather-colors: true
 multiworld:
 ## Include any worlds where you want to have MythicDrops
 ## create drops here.
