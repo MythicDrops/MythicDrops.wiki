@@ -19,9 +19,45 @@ Item generation in MythicDrops is rather complex. We first check if the item can
 ### How do I insert a random number into my item's lore?
 Use %rand firstnumber-secondnumber% to generate a random number between firstnumber and secondnumber.
 
+## Custom Items
+### How do I add enchantments to custom items?
+```YAML
+socketsword:
+  materialName: WOOD_SWORD
+  displayName: '&2Socket Sword (Unique)'
+  lore:
+  - '&7This sword has sockets!'
+  - '&2(Socket)'
+  - '&2(Socket)'
+  - '&2(Socket)'
+  - '&7Find a &2Socket Gem&7 to fill a &2(Socket)'
+  enchantments:
+    DAMAGE_ALL: 5
+  spawnOnMonsterWeight: 100
+  chanceToDropOnMonsterDeath: 1.0
+  broadcastOnFind: true
+```
+
 ## Socketting
 ### How do I use a Socket Gem?
 In order to use a Socket Gem, you must look at the type of the Socket Gem. If it says "TOOL" on the last line of the gem, you can only use that gem on tools. It's the same for armor, but it obviously says "ARMOR." You can use gems that say "ANY" on either tools or armor. After acquiring a Socket Gem and an item that has a "(Socket)" on it, you need to right click with the Socket Gem in your hand. You then right click with the item with the open socket in your hand. Voila! You have socketted an item.
+### Aura Gems
+```YAML
+Healing Aura:
+    type: WEAPON
+    potion-effects:
+      REGENERATION:
+        intensity: 1
+        duration: 10000 
+        target: AURA 
+        radius: 11 
+        affectsWielder: true 
+        affectsTarget: true
+    weight: 50
+    suffix: of Healing Aura
+    lore:
+    - 'armour healing aura'
+```
 
 ## Identifying
 ### How do I use an Identity Tome?
@@ -32,5 +68,5 @@ You must first acquire an Identity Tome and an Unidentified Item. Once you do so
 If you go into the config.yml, there's an option there under the "options" heading. It is named "display-mob-equipment" and it controls whether or not mobs appear to have items equipped.
 
 ## Bug Reports
-### I don't want to create ANOTHER account to report bugs. Why do you use GitHub for issues instead of BukkitDev?
-Well, BukkitDev's issue tracker is nice, but I can't easily access it from anywhere but http://dev.bukkit.org/. Meanwhile, I can access GitHub's issue tracker from my phone, from the internet, from my desktop, etc. Since I also host all of my code on GitHub, it enables me to refer to the tickets inside my code and not have to worry about manually linking all over the place.
+### I don't want to create ANOTHER account to report bugs. Why do you use GitHub for issues instead of BukkitDev/Spigot?
+It enables me to refer to the tickets inside my code and not have to worry about manually linking all over the place.
