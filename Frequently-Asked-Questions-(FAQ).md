@@ -3,7 +3,10 @@
 Make sure to shut down the server first, make your changes, and then restart the server.
 
 ### Is there a reload command? That'd solve the problem from the first question!
-I've tried writing an effective reload command for a few months now; none of my methods seem to work. Until I can figure out the best way to do so, I will not add a reload command.
+Yes. It's not guaranteed to work the way you want it to, so please refer to the answer from the first question.
+
+### What are safe enchantments?
+Safe enchantments are enchantments that can be put on items in vanilla Minecraft.
 
 ## Mob Drops
 ### I added new tiers. Why don't mobs drop them?
