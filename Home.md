@@ -8,3 +8,5 @@ It takes after Diablo and Torchlight in many regards, especially in its randomiz
 [[MythicDrops Permissions|mythicdrops-permissions]]
 
 [[Frequently Asked Questions (FAQ)|frequently-asked-questions-(faq)]]
+
+[[WorldGuard Support|WorldGuard-Support]]
